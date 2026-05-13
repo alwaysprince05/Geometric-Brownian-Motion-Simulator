@@ -1,67 +1,56 @@
-# 📈 Geometric Brownian Motion (GBM) Simulator
+# ⚡ PRISM-V1: Geometric Brownian Motion Simulator
 
-A premium, interactive simulator for **Geometric Brownian Motion (GBM)**, the mathematical foundation for modeling stock prices in the Black-Scholes framework. This tool allows users to visualize stochastic processes with real-time parameter tuning and animated path generation.
+![Dashboard Preview](dashboard_preview.png)
 
----
+## 📊 Institutional Quantitative Terminal
+PRISM-V1 is a high-fidelity **Geometric Brownian Motion (GBM)** simulator designed with an institutional HFT (High-Frequency Trading) aesthetic. It provides real-time stochastic path generation and risk analytics for financial modeling.
 
-## 🌟 Features
+### 🚀 Key Features
+- **Stochastic Path Engine**: Simulates multiple price paths using the GBM stochastic differential equation: $dS_t = \mu S_t dt + \sigma S_t dW_t$.
+- **HFT Terminal UI**: Sleek, dark-mode interface built with Streamlit and custom CSS for a premium trading feel.
+- **Real-time Analytics**: Instant calculation of Terminal Price statistics (Mean, Volatility, Max/Min ranges).
+- **Interactive Visualizations**: High-performance Plotly charts showing individual paths, expected value projections, and terminal distributions.
+- **Configurable Parameters**: Full control over Annual Drift ($\mu$), Volatility ($\sigma$), Time Horizon, and Stochastic Seeds.
 
-- **Interactive Dashboard**: Adjust drift ($\mu$), volatility ($\sigma$), and initial price ($S_0$) on the fly.
-- **Monte Carlo Simulations**: Generate hundreds of potential price paths simultaneously.
-- **Real-time Animation**: Watch the stochastic process evolve over the time horizon.
-- **Statistical Analysis**: View the distribution of terminal prices and compare against theoretical expected values.
-- **Premium Aesthetics**: Clean, modern UI designed for clarity and visual impact.
-
-## 🚀 Getting Started
+## 🛠 Installation & Usage
 
 ### Prerequisites
-
 - Python 3.8+
-- pip
+- Pip
 
-### Installation
-
-1. **Clone the repository:**
+### Setup
+1. Clone the repository:
    ```bash
-   git clone https://github.com/alwaysprince05/UPI_Without_Internet
+   git clone git@github.com:alwaysprince05/Geometric-Brownian-Motion-Simulator.git
    cd Geometric-Brownian-Motion-Simulator
    ```
 
-2. **Install dependencies:**
+2. Create a virtual environment:
    ```bash
-   pip install numpy matplotlib scipy streamlit
+   python3 -m venv venv
+   source venv/bin/activate
    ```
 
-### Usage
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(Note: Requirements include `streamlit`, `numpy`, `plotly`, and `pandas`)*
 
-To start the interactive web application:
-```bash
-streamlit run app.py
-```
+4. Launch the terminal:
+   ```bash
+   streamlit run app.py
+   ```
 
-Alternatively, run the standalone animation script:
-```bash
-python main.py
-```
-
-## 🧠 Mathematical Foundation
-
-The simulator uses the stochastic differential equation:
-$$dS_t = \mu S_t dt + \sigma S_t dW_t$$
-
-Where:
-- $S_t$ is the asset price at time $t$.
-- $\mu$ is the drift coefficient (expected return).
-- $\sigma$ is the volatility (standard deviation of returns).
-- $W_t$ is a Wiener process (Brownian motion).
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## 🧪 Mathematical Model
+The simulator uses the closed-form solution of the GBM SDE:
+$$S_t = S_0 \exp\left(\left(\mu - \frac{\sigma^2}{2}\right)t + \sigma W_t\right)$$
+Where $W_t \sim N(0, t)$ represents standard Brownian motion.
 
 ## 👤 Author
+Developed by **alwaysprince05** (Prince Maurya).
+- **GitHub**: [@alwaysprince05](https://github.com/alwaysprince05)
+- **Email**: prince.p24@medhaviskillsuniversity.edu.in
 
-**Prince Maurya**
-- GitHub: [@alwaysprince05](https://github.com/alwaysprince05)
+---
+🔒 **PRISM QUANT ENGINE** | SECURE TERMINAL | v2.4.0-STABLE
